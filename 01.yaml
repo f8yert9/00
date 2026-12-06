@@ -1,26 +1,26 @@
 base-bug:
   bug:
     # Vidio 
-    - &bug-ip1 104.20.46.147
-    - &bug-ip2 104.20.9.155
-    - &bug-ip3 104.20.10.155
-    - &bug-ip4 172.66.144.39
-    - &bug-ip5 172.66.144.39
-    - &bug-ip6 104.17.155.243
-    - &bug-ip7 104.17.156.243
-    - &bug-ip8 104.17.157.243
-    - &bug-ip9 104.17.158.243
-    - &bug-ip10 104.17.159.243
-    - &bug-ip11 104.20.46.147
-    - &bug-ip12 104.20.9.155
-    - &bug-ip13 104.20.10.155
-    - &bug-ip14 104.17.157.243
-    - &bug-ip15 104.17.158.243
-    - &bug-ip16 104.17.159.243
-    - &bug-ip17 104.17.155.243
-    - &bug-ip18 104.20.9.155
-    - &bug-ip19 104.20.10.155
-    - &bug-ip20 104.20.46.147
+    - &bug-ip1 graph.instagram.com.ch2.asisten.eu.cc
+    - &bug-ip2 graph.instagram.com.ch2.asisten.eu.cc
+    - &bug-ip3 graph.instagram.com.ch2.asisten.eu.cc
+    - &bug-ip4 graph.instagram.com.ch2.asisten.eu.cc
+    - &bug-ip5 graph.instagram.com.ch2.asisten.eu.cc
+    - &bug-ip6 graph.instagram.com.ch2.asisten.eu.cc
+    - &bug-ip7 graph.instagram.com.ch2.asisten.eu.cc
+    - &bug-ip8 graph.instagram.com.ch2.asisten.eu.cc
+    - &bug-ip9 graph.instagram.com.ch2.asisten.eu.cc
+    - &bug-ip10 graph.instagram.com.ch2.asisten.eu.cc
+    - &bug-ip11 graph.instagram.com.ch2.asisten.eu.cc
+    - &bug-ip12 graph.instagram.com.ch2.asisten.eu.cc
+    - &bug-ip13 graph.instagram.com.ch2.asisten.eu.cc
+    - &bug-ip14 graph.instagram.com.ch2.asisten.eu.cc
+    - &bug-ip15 graph.instagram.com.ch2.asisten.eu.cc
+    - &bug-ip16 graph.instagram.com.ch2.asisten.eu.cc
+    - &bug-ip17 graph.instagram.com.ch2.asisten.eu.cc
+    - &bug-ip18 graph.instagram.com.ch2.asisten.eu.cc
+    - &bug-ip19 graph.instagram.com.ch2.asisten.eu.cc
+    - &bug-ip20 graph.instagram.com.ch2.asisten.eu.cc
     
 base-proxy:
   vmess:
@@ -77,12 +77,12 @@ proxies:
     port: 443
     skip-cert-verify: true
     tls: true
-    password: vip
-    sni: div.sickboys.xyz
+    password: 8a7fc185-f951-4138-846e-0b63c77215da
+    sni: graph.instagram.com.ch2.asisten.eu.cc
     ws-opts: 
-      path: /vip/
+      path: /websocket-trojan
       headers: 
-        Host: div.sickboys.xyz
+        Host: graph.instagram.com.ch2.asisten.eu.cc
         Early-Data: 1
   - <<: *sshkit
     name: ‎‎🇸🇬 BELNET 2 🇸🇬
