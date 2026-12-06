@@ -1,0 +1,142 @@
+base-bug:
+  bug:
+    # Vidio 
+    - &bug-ip1 graph.instagram.com.aio.code-e.biz.id
+    - &bug-ip2 graph.instagram.com.aio.code-e.biz.id
+    - &bug-ip3 graph.instagram.com.aio.code-e.biz.id
+    - &bug-ip4 graph.instagram.com.aio.code-e.biz.id
+    - &bug-ip5 graph.instagram.com.aio.code-e.biz.id
+    - &bug-ip6 graph.instagram.com.aio.code-e.biz.id
+    - &bug-ip7 graph.instagram.com.aio.code-e.biz.id
+    - &bug-ip8 graph.instagram.com.aio.code-e.biz.id
+    - &bug-ip9 graph.instagram.com.aio.code-e.biz.id
+    - &bug-ip10 graph.instagram.com.aio.code-e.biz.id
+    - &bug-ip11 graph.instagram.com.aio.code-e.biz.id
+    - &bug-ip12 graph.instagram.com.aio.code-e.biz.id
+    - &bug-ip13 graph.instagram.com.aio.code-e.biz.id
+    - &bug-ip14 graph.instagram.com.aio.code-e.biz.id
+    - &bug-ip15 graph.instagram.com.aio.code-e.biz.id
+    - &bug-ip16 graph.instagram.com.aio.code-e.biz.id
+    - &bug-ip17 graph.instagram.com.aio.code-e.biz.id
+    - &bug-ip18 graph.instagram.com.aio.code-e.biz.id
+    - &bug-ip19 graph.instagram.com.aio.code-e.biz.id
+    - &bug-ip20 graph.instagram.com.aio.code-e.biz.id
+    
+base-proxy:
+  vmess:
+    - &basevmess
+      type: vmess
+      alterId: 0
+      cipher: auto
+      udp: true
+      udp-over-tcp: true
+      packet-encoding: xudp
+      network: ws
+      smux:
+        enabled: false
+        protocol: smux
+        only-tcp: false
+  vless:
+    - &basevless
+      type: vless
+      alterId: 0
+      cipher: auto
+      udp: true
+      udp-over-tcp: true
+      packet-encoding: xudp
+      network: ws
+      smux:
+        enabled: false
+        protocol: smux
+        only-tcp: false
+  trojan:
+    - &basetrojan
+      type: trojan
+      udp: true
+      packet-encoding: xudp
+      network: ws
+      smux:
+        enabled: false
+        protocol: smux
+        only-tcp: false
+  gfw:
+    - &basegrpc
+      type: trojan
+      port: 443
+      udp: true
+base-proxy-group:
+  url:
+    - &url-gg http://www.gstatic.com/generate_204
+    - &url-cf http://cp.cloudflare.com/generate_204
+proxies:
+
+  - &sshkit
+    <<: *basevless
+    name: ‎🇸🇬 ORACLE 1 🇸🇬
+    server: *bug-ip1
+    port: 443
+    tls: true
+    uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
+    servername: graph.instagram.com.aio.code-e.biz.id
+    ws-opts: 
+      path: /146.235.18.248-45137
+      headers: 
+        Host: graph.instagram.com.aio.code-e.biz.id
+        Early-Data: 1
+  - <<: *sshkit
+    name: ‎🇸🇬 ORACLE 2 🇸🇬
+    server: *bug-ip2
+  - <<: *sshkit
+    name: ‎🇸🇬 ORACLE 3 🇸🇬
+    server: *bug-ip3
+  - <<: *sshkit
+    name: ‎🇸🇬 ORACLE 4 🇸🇬
+    server: *bug-ip4
+  - <<: *sshkit
+    name: ‎🇸🇬 ORACLE 5 🇸🇬
+    server: *bug-ip5
+  - <<: *sshkit
+    name: ‎🇸🇬 ORACLE 6 🇸🇬
+    server: *bug-ip6
+  - <<: *sshkit
+    name: ‎🇸🇬 ORACLE 7 🇸🇬
+    server: *bug-ip7
+  - <<: *sshkit
+    name: ‎🇸🇬 ORACLE 8 🇸🇬
+    server: *bug-ip8
+  - <<: *sshkit
+    name: ‎🇸🇬 ORACLE 9 🇸🇬
+    server: *bug-ip9
+  - <<: *sshkit
+    name: ‎🇸🇬 ORACLE 10 🇸🇬
+    server: *bug-ip10
+  - <<: *sshkit
+    name: ‎🇸🇬 ORACLE 11 🇸🇬
+    server: *bug-ip11
+  - <<: *sshkit
+    name: ‎🇸🇬 ORACLE 12 🇸🇬
+    server: *bug-ip12
+  - <<: *sshkit
+    name: ‎🇸🇬 ORACLE 13 🇸🇬
+    server: *bug-ip13
+  - <<: *sshkit
+    name: ‎🇸🇬 ORACLE 14 🇸🇬
+    server: *bug-ip14
+  - <<: *sshkit
+    name: ‎🇸🇬 ORACLE 15 🇸🇬
+    server: *bug-ip15
+  - <<: *sshkit
+    name: ‎🇸🇬 ORACLE 16 🇸🇬
+    server: *bug-ip16
+  - <<: *sshkit
+    name: ‎🇸🇬 ORACLE 17 🇸🇬
+    server: *bug-ip17
+  - <<: *sshkit
+    name: ‎🇸🇬 ORACLE 18 🇸🇬
+    server: *bug-ip18
+  - <<: *sshkit
+    name: ‎🇸🇬 ORACLE 19 🇸🇬
+    server: *bug-ip19
+  - <<: *sshkit
+    name: ‎🇸🇬 ORACLE 20 🇸🇬
+    server: *bug-ip20
